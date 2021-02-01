@@ -1,5 +1,5 @@
-# Volume to Weight conversions
-## Question
+# Questions asked in the Slack
+## Volume to Weight conversions
 Am I right to assume that servings get converted between volume and weight 1:1? Eg. 240ml will be calculated as 240g? Example:
 {
   "_id": "0071464302511"
