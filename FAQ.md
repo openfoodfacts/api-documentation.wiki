@@ -67,3 +67,19 @@ Pierre Slamich Gluten presence is derived from (the ingredient lists/our ability
 so for the ingredients, we need to go back for the root
 11:15
 for any gluten label, we could add it in label (but the risk is that users abuse the feature to mark products as gluten free, without them actually having a gluten free label)
+
+## CSV Export
+
+I have downloaded the database once again, using the link you provided in November. However, instead of seeing 1,5 million observations as I did in November, I now see much less (around 500k). Is the link still valid for the most updated and complete full database of Open Food Facts? If not, could you please be kind to provide us with one? If so, maybe you could help clarify why there is less observations now?
+
+It is possible that the export was not successful at some point. It is regenerated every night.
+
+
+## PNNS groups
+ I have noticed 9 main food categories (in “pnns_groups_1”) and 37 sub-categories (in “pnns_groups_2”). I wonder in what is this classification based. A specific classification system? Also, why is there some classified as “unkown”?
+
+
+
+Those are the categories used by the Nutri-Score team (EREN). PNNS stands for the French Programme National Nutrition et Santé. We mapped the Open Food Facts categories to the PNNS categories so that the EREN team could more easily conduct their studies. A lot of their published papers use those PNNS categories.
+
+Similarly we are now also trying to map CIQUAL categories (used by Oqali) to the OFF categories.
